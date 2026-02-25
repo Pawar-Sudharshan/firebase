@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System (Compat Version)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9;
+         }
+
+        .container {
+             max-width: 400px;
+             background: rgb(65, 157, 218);
+             padding: 20px;
+             border-radius: 8px;
+             box-shadow: 0 0 10px rgba(0,0,0,0.1);
+             margin-top: 20vh;
+             
+         }
+
+        input {
+             width: 90%; padding: 8px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px;
+        }
+
+        button {
+             padding: 10px; margin: 5px 2px; border: none; border-radius: 4px; cursor: pointer; color: white;
+        }
+
+        #addBtn {
+            background-color: #3128a7;
+         }
+
+        #readBtn {
+            background-color: #680f4a;
+        }
+
+        #updateBtn {
+            background-color: #139453; color: black;
+        }
+
+        #deleteBtn {
+            background-color: #dbd82d;
+        }
+
+        .output-box {
+            margin-top: 20px; padding: 10px; background: #e9ecef; border-radius: 4px; min-height: 50px;
+        }
+    </style>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<center>
+    <div class="container">
+    <h2>Student Management System</h2>
+   
+    <label>Student ID:</label>
+    <input type="text" id="stdId" placeholder="e.g 7" required>
+   
+    <label>Name:</label>
+    <input type="text" id="name" placeholder="e.g Hari"  required>
+   
+    <label>Regular: </label>
+    <input type="text" id="regular" placeholder="e.g Yes" required>
+
+    <div>
+        <button id="addBtn">Add Student</button>
+        <button id="readBtn">Read Data</button>
+        <button id="updateBtn">Update</button>
+        <button id="deleteBtn">Delete Student</button>
+    </div>
+
+    <h3> Database:</h3>
+    <div id="output" class="output-box">Click on Read Data to see stored data</div>
+
+    <script src="firebase.js"></script>
+</div>
+</center>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "firebase",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Pawar-Sudharshan/firebase#readme",
+  "bugs": {
+    "url": "https://github.com/Pawar-Sudharshan/firebase/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pawar-Sudharshan/firebase.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "firebase": "^12.9.0"
+  }
+}
